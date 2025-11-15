@@ -1,0 +1,319 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style type="text/css">
+@media only screen and (max-width: 600px) {
+table[class="main"] { width: 100% !important; }
+td[class="mobile-padding"] { padding: 15px !important; }
+h2[class="mobile-header"] { font-size: 20px !important; }
+h3[class="mobile-subheader"] { font-size: 18px !important; }
+.stats-grid { display: block !important; }
+.stat-card { display: block !important; width: 100% !important; margin-bottom: 15px !important; }
+.ranking-table { font-size: 12px !important; }
+.ranking-table th, .ranking-table td { padding: 8px 4px !important; }
+}
+</style>
+</head>
+
+<body style="margin: 0; padding: 0; background-color: #f5f7fa; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; width: 100%;">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f5f7fa; min-width: 100%;">
+<tr>
+<td align="center" style="padding: 0 15px;">
+<table border="0" cellpadding="0" cellspacing="0" width="600" class="main" style="max-width: 600px; width: 100%;">
+<!-- Header Section -->
+<tr>
+<td align="center" style="background: linear-gradient(135deg, #1b489b 0%, #0c0f24 100%); background-color: #1b489b; padding: 30px 20px; border-radius: 12px 12px 0 0;" class="mobile-padding">
+<img src="https://dcg-files.s3.us-east-1.amazonaws.com/AI/Caldwell+Group+-+eXp+-+White.png" alt="Caldwell Group eXp" width="200" height="auto" style="display: block; border: 0; outline: none; text-decoration: none; max-width: 100%; height: auto; margin-bottom: 20px;">
+<h1 style="color: #ffffff; font-family: Arial, sans-serif; font-size: 28px; font-weight: bold; margin: 0 0 10px 0; text-align: center;">
+💪 Week 47 Performance Report
+</h1>
+<div style="background-color: rgba(255, 255, 255, 0.2); border-radius: 25px; padding: 10px 20px; display: inline-block; color: #ffffff; font-size: 18px; font-weight: bold; font-family: Arial, sans-serif;">
+Performance Score: 64.7/100
+</div>
+</td>
+</tr>
+
+<!-- Personal Message Section -->
+<tr>
+<td style="background-color: #ffffff; padding: 25px 20px 0 20px; font-family: Arial, sans-serif; font-size: 16px; line-height: 24px; color: #2d323c;" class="mobile-padding">
+<p style="margin: 0 0 15px 0;">Hi Ashley Sanchez! You're Ranked #4!</p>
+<p style="margin: 0 0 15px 0;">You're performing above the team average. Strong foundation to build on.</p>
+<p style="margin: 0 0 15px 0;">Here's how this week shaped up and what to focus on next.</p>
+</td>
+</tr>
+
+<!-- Key Insight Callout -->
+<tr>
+<td style="background-color: #ffffff; padding: 0 20px;" class="mobile-padding">
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td style="background-color: #f8faff; border-left: 4px solid #1b489b; padding: 20px; font-family: Arial, sans-serif; font-size: 16px; line-height: 24px; color: #2d323c;">
+<p style="margin: 0; font-weight: bold;">Consistency beats perfection. Small daily improvements compound into major victories.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<!-- Your Rankings Section Title -->
+<tr>
+<td style="background-color: #ffffff; padding: 25px 20px 0 20px;" class="mobile-padding">
+<h2 style="font-size: 14px; font-weight: bold; color: #a4acba; margin: 0 0 20px 0; font-family: Arial, sans-serif; text-transform: uppercase; letter-spacing: 1px; border-bottom: 2px solid #1b489b; padding-bottom: 8px; display: inline-block;">Your Rankings!</h2>
+</td>
+</tr>
+
+
+<!-- Stats Grid Section -->
+<tr>
+<td style="background-color: #ffffff; padding: 15px 20px 25px 20px; font-family: Arial, sans-serif; font-size: 16px; line-height: 24px; color: #2d323c; border-bottom: 1px solid #f0f0f0;" class="mobile-padding">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" class="stats-grid">
+
+<tr>
+<td style="width: 100%; padding: 10px; vertical-align: top;" class="stat-card">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #fafafa; border-radius: 8px; text-align: center;">
+<tr>
+<td style="padding: 20px;">
+<h3 style="margin: 0 0 5px 0; font-size: 40px; color: #0c0f24; font-family: Arial, sans-serif; font-weight: bold;">8</h3>
+<p style="margin: 0 0 5px 0; color: #6c757d; font-size: 14px; font-family: Arial, sans-serif;">Units Closed</p>
+<small style="color: #1b489b; font-family: Arial, sans-serif; font-weight: bold;">Rank #4</small>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td style="width: 100%; padding: 10px; vertical-align: top;" class="stat-card">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #fafafa; border-radius: 8px; text-align: center;">
+<tr>
+<td style="padding: 20px;">
+<h3 style="margin: 0 0 5px 0; font-size: 40px; color: #0c0f24; font-family: Arial, sans-serif; font-weight: bold;">$3,371,848</h3>
+<p style="margin: 0 0 5px 0; color: #6c757d; font-size: 14px; font-family: Arial, sans-serif;">Total Volume</p>
+<small style="color: #1b489b; font-family: Arial, sans-serif; font-weight: bold;">Rank #4</small>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td style="width: 100%; padding: 10px; vertical-align: top;" class="stat-card">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #fafafa; border-radius: 8px; text-align: center;">
+<tr>
+<td style="padding: 20px;">
+<h3 style="margin: 0 0 5px 0; font-size: 40px; color: #0c0f24; font-family: Arial, sans-serif; font-weight: bold;">2</h3>
+<p style="margin: 0 0 5px 0; color: #6c757d; font-size: 14px; font-family: Arial, sans-serif;">Listings Taken</p>
+<small style="color: #1b489b; font-family: Arial, sans-serif; font-weight: bold;">Rank #3</small>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td style="width: 100%; padding: 10px; vertical-align: top;" class="stat-card">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #fafafa; border-radius: 8px; text-align: center;">
+<tr>
+<td style="padding: 20px;">
+<h3 style="margin: 0 0 5px 0; font-size: 40px; color: #0c0f24; font-family: Arial, sans-serif; font-weight: bold;">80.0%</h3>
+<p style="margin: 0 0 5px 0; color: #6c757d; font-size: 14px; font-family: Arial, sans-serif;">Unit Goal Progress</p>
+<small style="color: #1b489b; font-family: Arial, sans-serif; font-weight: bold;">Goal: 10 units</small>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td style="width: 100%; padding: 10px; vertical-align: top;" class="stat-card">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #fafafa; border-radius: 8px; text-align: center;">
+<tr>
+<td style="padding: 20px;">
+<h3 style="margin: 0 0 5px 0; font-size: 40px; color: #0c0f24; font-family: Arial, sans-serif; font-weight: bold;">112.0%</h3>
+<p style="margin: 0 0 5px 0; color: #6c757d; font-size: 14px; font-family: Arial, sans-serif;">Volume Goal Progress</p>
+<small style="color: #1b489b; font-family: Arial, sans-serif; font-weight: bold;">Goal: $3,000,000</small>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+</table>
+</td>
+</tr>
+
+<!-- Action Items Section -->
+<tr>
+<td style="background-color: #ffffff; padding: 25px 20px 0 20px;" class="mobile-padding">
+<h2 style="font-size: 14px; font-weight: bold; color: #a4acba; margin: 0 0 20px 0; font-family: Arial, sans-serif; text-transform: uppercase; letter-spacing: 1px; border-bottom: 2px solid #1b489b; padding-bottom: 8px; display: inline-block;">This Week's Focus</h2>
+</td>
+</tr>
+
+<tr>
+<td style="background-color: #ffffff; padding: 0 20px 25px 20px; border-bottom: 1px solid #f0f0f0;" class="mobile-padding">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background: linear-gradient(135deg, #F8FAFF 0%, #E1E3EE 100%); background-color: #F8FAFF; border-radius: 12px; margin: 20px 0; border: 2px solid #1b489b;">
+<tr>
+<td style="padding: 25px; font-family: Arial, sans-serif;" class="mobile-padding">
+<h3 style="color: #0c0f24; margin: 0 0 20px 0; font-size: 20px; font-weight: bold;">🎯 Your Action Plan</h3>
+<p style="margin: 0 0 15px 0; font-size: 16px; color: #2d323c; line-height: 24px;"><strong>Primary Focus:</strong> Optimize for higher value: target $500K+ properties and premium clients</p>
+<p style="margin: 0; font-size: 16px; color: #2d323c; line-height: 24px;"><strong>Remember:</strong> Consistent daily actions compound into extraordinary results. You're building something bigger than this week's numbers.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<!-- Team Rankings Section -->
+<tr>
+<td style="background-color: #ffffff; padding: 25px 20px 0 20px;" class="mobile-padding">
+<h2 style="font-size: 14px; font-weight: bold; color: #a4acba; margin: 0 0 20px 0; font-family: Arial, sans-serif; text-transform: uppercase; letter-spacing: 1px; border-bottom: 2px solid #1b489b; padding-bottom: 8px; display: inline-block;">Team Rankings</h2>
+</td>
+</tr>
+
+<tr>
+<td style="background-color: #ffffff; padding: 0 20px 25px 20px;" class="mobile-padding">
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%" class="ranking-table" style="border-collapse: collapse; margin: 20px 0; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+<thead>
+<tr style="background-color: #1b489b;">
+<th style="color: #ffffff; padding: 15px 8px; font-weight: 600; font-size: 14px; font-family: Arial, sans-serif; text-align: center;">Rank</th>
+<th style="color: #ffffff; padding: 15px 8px; font-weight: 600; font-size: 14px; font-family: Arial, sans-serif; text-align: left;">Agent</th>
+<th style="color: #ffffff; padding: 15px 8px; font-weight: 600; font-size: 14px; font-family: Arial, sans-serif; text-align: center;">Score</th>
+<th style="color: #ffffff; padding: 15px 8px; font-weight: 600; font-size: 14px; font-family: Arial, sans-serif; text-align: center;">Units</th>
+<th style="color: #ffffff; padding: 15px 8px; font-weight: 600; font-size: 14px; font-family: Arial, sans-serif; text-align: center;">Volume</th>
+<th style="color: #ffffff; padding: 15px 8px; font-weight: 600; font-size: 14px; font-family: Arial, sans-serif; text-align: center;">Listings</th>
+<th style="color: #ffffff; padding: 15px 8px; font-weight: 600; font-size: 14px; font-family: Arial, sans-serif; text-align: center;">Goal %</th>
+</tr>
+</thead>
+<tbody>
+
+<tr style="">
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">1</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; font-family: Arial, sans-serif; color: #2d323c;">Maria Smith</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">91.1</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">15</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: right; font-family: Arial, sans-serif; color: #2d323c;">$3,820,005</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">4</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">150.0%</td>
+</tr>
+
+<tr style="">
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">2</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; font-family: Arial, sans-serif; color: #2d323c;">Sandra White</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">91.0</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">12</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: right; font-family: Arial, sans-serif; color: #2d323c;">$5,928,972</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">4</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">80.0%</td>
+</tr>
+
+<tr style="background: linear-gradient(135deg, rgba(27, 72, 155, 0.1) 0%, rgba(12, 15, 36, 0.1) 100%); font-weight: bold;">
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">3</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; font-family: Arial, sans-serif; color: #2d323c;">Nancy Wilson</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">85.4</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">14</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: right; font-family: Arial, sans-serif; color: #2d323c;">$4,715,298</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">2</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">140.0%</td>
+</tr>
+
+<tr style="">
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">4</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; font-family: Arial, sans-serif; color: #2d323c;">Ashley Sanchez</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">64.7</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">8</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: right; font-family: Arial, sans-serif; color: #2d323c;">$3,371,848</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">2</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid #e0e0e0; text-align: center; font-family: Arial, sans-serif; color: #2d323c;">80.0%</td>
+</tr>
+
+</tbody>
+</table>
+
+</td>
+</tr>
+
+<!-- Section Separator -->
+<tr>
+<td style="background-color: #ffffff; padding: 0;" class="mobile-padding">
+<hr style="border: none; border-top: 1px solid #e0e0e0; margin: 15px 0;">
+</td>
+</tr>
+
+<!-- How Rankings are Calculated Section -->
+<tr>
+<td style="background-color: #ffffff; padding: 25px 20px 0 20px;" class="mobile-padding">
+<h2 style="font-size: 14px; font-weight: bold; color: #a4acba; margin: 0 0 20px 0; font-family: Arial, sans-serif; text-transform: uppercase; letter-spacing: 1px; border-bottom: 2px solid #1b489b; padding-bottom: 8px; display: inline-block;">How Rankings Are Calculated</h2>
+</td>
+</tr>
+
+<tr>
+<td style="background-color: #ffffff; padding: 0 20px 25px 20px; border-bottom: 1px solid #f0f0f0;" class="mobile-padding">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f8faff; border-radius: 8px; padding: 20px; margin: 20px 0;">
+<tr>
+<td style="font-family: Arial, sans-serif; font-size: 14px; line-height: 22px; color: #2d323c;">
+<p style="margin: 0 0 15px 0;"><strong>Your Performance Score (0-100) is calculated using these weighted factors:</strong></p>
+<ul style="margin: 0 0 15px 0; padding-left: 20px;">
+<li style="margin-bottom: 8px;"><strong>Units Closed (30%):</strong> Your total closed transactions compared to the team leader</li>
+<li style="margin-bottom: 8px;"><strong>Sales Volume (25%):</strong> Your total dollar volume compared to the team leader</li>
+<li style="margin-bottom: 8px;"><strong>Listings Taken (15%):</strong> New listings you've secured compared to the team leader</li>
+<li style="margin-bottom: 8px;"><strong>Unit Goal Progress (15%):</strong> How close you are to achieving your unit goal</li>
+<li style="margin-bottom: 8px;"><strong>Volume Goal Progress (15%):</strong> How close you are to achieving your volume goal</li>
+</ul>
+<p style="margin: 0; font-style: italic; color: #6c757d;">Rankings are updated weekly and reflect your performance relative to your teammates. The higher your score, the higher your rank!</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<!-- Footer Section -->
+<tr>
+<td align="center" style="background: linear-gradient(135deg, #0c0f24 0%, #1b489b 100%); background-color: #0c0f24; color: #ffffff; padding: 30px 20px; border-radius: 0 0 12px 12px; font-family: Arial, sans-serif;" class="mobile-padding">
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin: 25px 0; background-color: rgba(255,255,255,0.1); border-radius: 8px;">
+<tr>
+<td style="padding: 20px; text-align: center;">
+<p style="font-size: 17px; margin: 0 0 12px 0; color: #ffffff; font-weight: bold;">Team Performance Summary</p>
+<p style="font-size: 14px; margin: 0; color: #ffffff; line-height: 20px;">
+<strong>Total Team Production:</strong> 53 units • $18,855,883<br>
+<strong>Team Average:</strong> 8.8 units • $3,142,647
+</p>
+</td>
+</tr>
+</table>
+
+<hr style="border: none; border-top: 1px solid rgba(255,255,255,0.2); margin: 25px 0 20px 0;">
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td style="text-align: center;">
+<p style="margin: 0; font-size: 14px; color: #ffffff; line-height: 20px;">
+Keep pushing forward,<br>
+<strong>Derek Caldwell</strong><br>
+</p>
+</td>
+</tr>
+</table>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-top: 20px;">
+<tr>
+<td align="center">
+<img src="https://dcg-files.s3.us-east-1.amazonaws.com/AI/Retro-Circle-Logo-White.png" alt="Retro Circle Logo" width="60" height="60" style="display: block; border: 0; outline: none; text-decoration: none; max-width: 100%; height: auto;">
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+
+</table>
+</td>
+</tr>
+</table>
+
+</body>
+</html>
