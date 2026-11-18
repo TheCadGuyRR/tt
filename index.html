@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08150f">
+    <title>Touchline — Top-down football</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main id="app">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Touchline home"><span class="brand-mark">T</span> TOUCHLINE</a>
+        <div id="scoreboard" class="scoreboard" aria-live="polite"></div>
+        <button id="pause-button" class="icon-button" aria-label="Pause game" title="Pause (Esc)">Ⅱ</button>
+      </header>
+      <section id="game-shell" class="game-shell">
+        <canvas id="game" aria-label="Top-down football game"></canvas>
+        <div id="overlay" class="overlay"></div>
+        <div id="toast" class="toast" role="status"></div>
+        <div id="match-hint" class="match-hint"></div>
+      </section>
+      <footer class="controls-hint">
+        <span><kbd>WASD</kbd> move</span><span><kbd>SHIFT</kbd> sprint</span><span><kbd>X</kbd> flick / juke</span>
+        <span><kbd>LMB</kbd> pass / tackle</span><span><kbd>RMB</kbd> shoot / slide</span>
+        <span><kbd>E</kbd> skill / press</span><span><kbd>Q</kbd> select player</span>
+      </footer>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
